@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>제주도 가성비 순수 온돌방 숙소 비교 (2026.12.12~12.15)</title>
+  <title>제주도 아기 동반 온돌·독채·가성비 숙소 통합 비교 (2026.12.12~12.15)</title>
   <style>
     @page {
       size: A4 portrait;
@@ -28,7 +28,7 @@
     }
 
     .page-wrap {
-      max-width: 940px;
+      max-width: 960px;
       margin: 0 auto;
       background: #ffffff;
       padding: 22px 26px 30px;
@@ -37,7 +37,7 @@
     @media print {
       body {
         background: #ffffff;
-        font-size: 8.8pt;
+        font-size: 8.7pt;
       }
       .page-wrap {
         max-width: none;
@@ -90,8 +90,12 @@
       background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
       color: #ffffff;
       border-radius: 12px;
-      padding: 13px 18px;
+      padding: 12px 17px;
       margin-bottom: 10px;
+    }
+
+    .hero.emerald {
+      background: linear-gradient(135deg, #064e3b 0%, #059669 100%);
     }
 
     .hero-tag {
@@ -99,7 +103,7 @@
       background: rgba(255, 255, 255, 0.16);
       border: 1px solid rgba(255, 255, 255, 0.25);
       color: #e0f2fe;
-      font-size: 7.8pt;
+      font-size: 7.7pt;
       font-weight: 700;
       padding: 2px 9px;
       border-radius: 999px;
@@ -108,15 +112,19 @@
 
     .hero h1 {
       margin: 0 0 3px 0;
-      font-size: 15.5pt;
+      font-size: 15pt;
       letter-spacing: -0.3px;
       line-height: 1.2;
     }
 
     .hero-meta {
-      font-size: 8.1pt;
+      font-size: 8pt;
       color: #dbeafe;
       margin: 0;
+    }
+
+    .hero.emerald .hero-meta {
+      color: #d1fae5;
     }
 
     .top-picks {
@@ -130,15 +138,16 @@
       border: 1px solid #cbd5e1;
       border-top: 4px solid #2563eb;
       border-radius: 9px;
-      padding: 8px 10px;
+      padding: 7.5px 9.5px;
       background: #f8fafc;
     }
 
     .pick-card.green { border-top-color: #059669; }
     .pick-card.amber { border-top-color: #d97706; }
+    .pick-card.rose { border-top-color: #e11d48; }
 
     .pick-label {
-      font-size: 7.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #2563eb;
       margin-bottom: 2px;
@@ -146,40 +155,41 @@
 
     .pick-card.green .pick-label { color: #059669; }
     .pick-card.amber .pick-label { color: #b45309; }
+    .pick-card.rose .pick-label { color: #be123c; }
 
     .pick-name {
-      font-size: 10.2pt;
+      font-size: 10pt;
       font-weight: 700;
       color: #0f172a;
       margin: 0 0 2px 0;
     }
 
     .pick-price {
-      font-size: 9.2pt;
+      font-size: 9pt;
       font-weight: 700;
       color: #dc2626;
-      margin: 0 0 3px 0;
+      margin: 0 0 2.5px 0;
     }
 
     .pick-desc {
-      font-size: 7.6pt;
+      font-size: 7.5pt;
       color: #475569;
-      margin: 0 0 5px 0;
+      margin: 0 0 4px 0;
     }
 
     .pick-link {
       display: inline-block;
-      font-size: 7.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #1d4ed8;
       text-decoration: underline;
     }
 
     h2 {
-      font-size: 11.2pt;
+      font-size: 10.8pt;
       color: #0f172a;
-      margin: 10px 0 6px 0;
-      padding-bottom: 4px;
+      margin: 9px 0 5.5px 0;
+      padding-bottom: 3.5px;
       border-bottom: 2px solid #0f172a;
       display: flex;
       justify-content: space-between;
@@ -187,8 +197,13 @@
       gap: 8px;
     }
 
+    h2.green-bar {
+      border-bottom-color: #065f46;
+      color: #064e3b;
+    }
+
     h2 span.sub {
-      font-size: 7.6pt;
+      font-size: 7.4pt;
       font-weight: 400;
       color: #475569;
       white-space: nowrap;
@@ -197,7 +212,7 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 7.6pt;
+      font-size: 7.5pt;
       margin-bottom: 6px;
     }
 
@@ -206,16 +221,21 @@
       color: #ffffff;
       font-weight: 700;
       text-align: left;
-      padding: 5px 5.5px;
+      padding: 4.6px 5.5px;
       border: 1px solid #0f172a;
       white-space: nowrap;
     }
 
+    table.green-head thead th {
+      background: #064e3b;
+      border-color: #064e3b;
+    }
+
     tbody td {
-      padding: 4.3px 5.5px;
+      padding: 4px 5.5px;
       border: 1px solid #cbd5e1;
       vertical-align: middle;
-      line-height: 1.28;
+      line-height: 1.26;
     }
 
     tbody tr:nth-child(even) {
@@ -235,7 +255,7 @@
 
     .region-sub {
       display: block;
-      font-size: 7.1pt;
+      font-size: 7pt;
       color: #64748b;
       font-weight: 400;
     }
@@ -247,15 +267,15 @@
 
     .price-sub {
       display: block;
-      font-size: 7pt;
+      font-size: 6.9pt;
       color: #64748b;
     }
 
     .badge {
       display: inline-block;
-      font-size: 7.1pt;
+      font-size: 7pt;
       font-weight: 700;
-      padding: 2px 5.5px;
+      padding: 1.5px 5px;
       border-radius: 4px;
       white-space: nowrap;
       text-decoration: none;
@@ -269,11 +289,13 @@
     .b-agoda { background: #fce7f3; color: #9d174d; border: 1px solid #f9a8d4; }
     .b-booking { background: #e0e7ff; color: #3730a3; border: 1px solid #a5b4fc; }
     .b-yeogi { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+    .b-airbnb { background: #ffe4e6; color: #be123c; border: 1px solid #fda4af; }
     .b-free { background: #d1fae5; color: #065f46; }
     .b-meal { background: #fef3c7; color: #92400e; }
+    .b-dok { background: #dcfce7; color: #166534; }
 
     .table-tip {
-      font-size: 7.4pt;
+      font-size: 7.3pt;
       color: #475569;
       margin: 2px 0 0 0;
     }
@@ -281,14 +303,22 @@
     .detail-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
+      gap: 7.5px;
     }
 
     .hotel-card {
       border: 1px solid #cbd5e1;
       border-radius: 9px;
-      padding: 9px 11px;
+      padding: 8px 10px;
       background: #ffffff;
+    }
+
+    .hotel-card.airbnb-card {
+      border-left: 4px solid #e11d48;
+    }
+
+    .hotel-card.extra-card {
+      border-left: 4px solid #059669;
     }
 
     .card-head {
@@ -296,25 +326,20 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 6px;
-      margin-bottom: 5px;
-      padding-bottom: 4px;
+      margin-bottom: 4.5px;
+      padding-bottom: 3.5px;
       border-bottom: 1px solid #e2e8f0;
     }
 
     .card-name {
-      font-size: 9.8pt;
+      font-size: 9.4pt;
       font-weight: 700;
       color: #0f172a;
       margin: 0;
     }
 
-    .card-name a {
-      color: #0f172a;
-      text-decoration: none;
-    }
-
     .card-region {
-      font-size: 7.5pt;
+      font-size: 7.3pt;
       color: #64748b;
       margin-top: 1px;
     }
@@ -322,17 +347,17 @@
     .card-prices {
       background: #f8fafc;
       border-radius: 6px;
-      padding: 5.5px 8px;
-      margin-bottom: 5px;
-      font-size: 8pt;
-      line-height: 1.35;
+      padding: 5px 7.5px;
+      margin-bottom: 4.5px;
+      font-size: 7.8pt;
+      line-height: 1.32;
     }
 
     .card-meta {
-      font-size: 7.7pt;
+      font-size: 7.5pt;
       color: #334155;
-      margin: 0 0 6px 0;
-      line-height: 1.34;
+      margin: 0 0 5.5px 0;
+      line-height: 1.32;
     }
 
     .card-meta p {
@@ -347,13 +372,13 @@
 
     .link-btn {
       display: inline-block;
-      font-size: 7.6pt;
+      font-size: 7.4pt;
       font-weight: 700;
       color: #1d4ed8;
       background: #eff6ff;
       border: 1px solid #93c5fd;
       text-decoration: underline;
-      padding: 3px 8px;
+      padding: 2.5px 7.5px;
       border-radius: 5px;
     }
 
@@ -364,19 +389,33 @@
       text-decoration: none;
     }
 
+    .link-btn.airbnb {
+      color: #ffffff;
+      background: #e11d48;
+      border-color: #e11d48;
+      text-decoration: none;
+    }
+
+    .link-btn.green {
+      color: #ffffff;
+      background: #059669;
+      border-color: #059669;
+      text-decoration: none;
+    }
+
     .note-box {
-      margin-top: 10px;
+      margin-top: 8px;
       background: #fffbeb;
       border: 1px solid #fcd34d;
-      border-radius: 9px;
-      padding: 9px 12px;
-      font-size: 7.8pt;
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 7.6pt;
       color: #78350f;
     }
 
     .note-box h3 {
-      margin: 0 0 4px 0;
-      font-size: 8.8pt;
+      margin: 0 0 3.5px 0;
+      font-size: 8.5pt;
       color: #92400e;
     }
 
@@ -390,9 +429,9 @@
     }
 
     .footer {
-      margin-top: 8px;
+      margin-top: 7px;
       text-align: center;
-      font-size: 7.3pt;
+      font-size: 7.1pt;
       color: #64748b;
     }
   </style>
@@ -400,18 +439,19 @@
 <body>
   <div class="page-wrap">
     <div class="web-bar no-print">
-      <div><strong>제주도 순수 온돌방 숙소 비교 리포트</strong> (2026.12.12~12.15 · 클릭 시 최저가 사이트 이동)</div>
+      <div><strong>제주도 아기 동반 온돌·독채·가성비 숙소 통합 비교 (총 24곳)</strong> · 2026.12.12~12.15</div>
       <div>
         <a href="jeju-ondol-hotels-2026-12.pdf" target="_blank">PDF 바로 열기</a>
         <a href="jeju-ondol-hotels-2026-12.pdf" download class="secondary">PDF 다운로드</a>
       </div>
     </div>
 
+    <!-- ==================== PAGE 1: PART 1 순수 온돌방 호텔 12곳 비교표 ==================== -->
     <div class="hero">
-      <div class="hero-tag">2026.12.12(토) ~ 12.15(화) · 3박 4일 · 성인 2인 기준</div>
-      <h1>제주도 가성비 순수 온돌방 숙소 가격 비교</h1>
+      <div class="hero-tag">2026.12.12(토) ~ 12.15(화) · 3박 4일 · 성인 2명 + 15개월 아기 기준</div>
+      <h1>제주도 아기 동반 가성비 숙소 통합 비교 (총 24곳)</h1>
       <p class="hero-meta">
-        침대 없는 바닥 요·이불 객실만 선별 · 4개 플랫폼(아고다·트립닷컴·부킹닷컴·여기어때) 실시간 조회 · 세금·봉사료 포함 최종가 (2026-12-08)
+        Part 1: 침대 없는 순수 온돌방 호텔 12곳 · Part 2: 에어비앤비 진짜 단독 독채 5곳 + 넓은 바닥·저상형·리조트 독채 7곳 (세금·수수료 포함 최종가, 2026-12-08)
       </p>
     </div>
 
@@ -420,28 +460,28 @@
         <div class="pick-label">조식 뷔페 + 23평 넓은 온돌 1위</div>
         <div class="pick-name">루체빌 (중문/안덕)</div>
         <div class="pick-price">조식 2인 3박 316,050원</div>
-        <p class="pick-desc">트립닷컴 최저가 (1박 105,350원) · 여기어때 대비 12.2만 원 저렴</p>
+        <p class="pick-desc">트립닷컴 최저가 (룸온리 252,366원) · 15개월 조식 무료</p>
         <a class="pick-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1458633&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 최저가 바로가기 ↗</a>
       </div>
       <div class="pick-card green">
         <div class="pick-label">초가성비 + 무료 간편 조식</div>
         <div class="pick-name">제주스카이호텔 (한림/애월)</div>
         <div class="pick-price">3박 144,231원 (1박 48,077원)</div>
-        <p class="pick-desc">트립닷컴 최저가 · 12/11 무료취소 · 토스트/커피 무료 제공</p>
+        <p class="pick-desc">트립닷컴 최저가 · 12/11 무료취소 · 토스트/커피 무료</p>
         <a class="pick-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=7625656&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 최저가 바로가기 ↗</a>
       </div>
       <div class="pick-card amber">
         <div class="pick-label">제주시내 + 조식 포함 1박 9만 원대</div>
         <div class="pick-name">신신호텔 제주시티 (제주시)</div>
         <div class="pick-price">조식 2인 3박 286,764원</div>
-        <p class="pick-desc">아고다 최저가 (1박 95,588원) · 공항 6km · 룸온리 부킹 227,775원</p>
+        <p class="pick-desc">아고다 최저가 (1박 95,588원) · 룸온리 부킹 227,775원</p>
         <a class="pick-link" href="https://www.agoda.com/ko-kr/jeju-shangrila-hotel_2/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;filterBenefits=78322&amp;syncIds=78322&amp;los=3" target="_blank">아고다(조식) 바로가기 ↗</a>
       </div>
     </div>
 
     <h2>
-      1. 전체 12개 숙소 최저가 비교 &amp; 바로가기
-      <span class="sub">숙소명 또는 최저가 링크를 클릭하면 12/12~12/15 예약 페이지로 바로 이동합니다</span>
+      [Part 1] 침대 없는 순수 온돌방 호텔 12곳 비교
+      <span class="sub">숙소명 또는 최저가 링크를 클릭하면 12/12~12/15 예약 페이지로 이동합니다</span>
     </h2>
 
     <table>
@@ -593,12 +633,225 @@
         </tr>
       </tbody>
     </table>
-    <p class="table-tip">※ <strong>안내:</strong> GitHub 저장소 미리보기(blob) 화면에서는 보안 정책상 PDF 내부 링크 클릭이 막힐 수 있습니다. <strong>https://momcast.github.io/jeju-ondol-hotels-2026/jeju-ondol-hotels-2026-12.pdf</strong> 주소 또는 PDF 다운로드 후 열어 클릭하세요.</p>
+    <p class="table-tip">※ GitHub 파일 미리보기(blob)는 보안 정책상 링크가 막힐 수 있으니 <strong>momcast.github.io</strong> 주소 또는 다운로드 후 열어 클릭하세요.</p>
 
+    <!-- ==================== PAGE 2: PART 2 에어비앤비 진짜 독채 5곳 + 추가 호텔·리조트 7곳 ==================== -->
+    <div class="page-break"></div>
+
+    <div class="hero emerald">
+      <div class="hero-tag">15개월 아기 동반 추가 탐색 · 3박 최종 총액 30만 원 이하 (청소비·수수료·세금 포함)</div>
+      <h1>[Part 2] 에어비앤비 진짜 독채 5곳 &amp; 넓은 바닥·저상형·독채 리조트 7곳</h1>
+      <p class="hero-meta">
+        에어비앤비는 펜션 객실·빌라 호실·호스트 1·2층 분리형 전부 탈락 → 건물 1채 단독 사용만 선별 · 호텔/리조트는 저상형·침대가드·넓은 바닥 기준
+      </p>
+    </div>
+
+    <div class="top-picks">
+      <div class="pick-card rose">
+        <div class="pick-label">에어비앤비 진짜 단독 독채 1위</div>
+        <div class="pick-name">스톤반 / 산수가옥</div>
+        <div class="pick-price">3박 299,586원 / 275,620원</div>
+        <p class="pick-desc">100% 독립 단층 주택 · 저상 매트리스·온돌방·울타리 잔디마당</p>
+        <a class="pick-link" href="https://www.airbnb.co.kr/rooms/21916681?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">스톤반 ↗</a> &nbsp;|&nbsp;
+        <a class="pick-link" href="https://www.airbnb.co.kr/rooms/677363972797492258?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">산수가옥 ↗</a>
+      </div>
+      <div class="pick-card green">
+        <div class="pick-label">조식 2인 포함 프라이빗 리조트 독채</div>
+        <div class="pick-name">아쿠아뷰티크 (월정리)</div>
+        <div class="pick-price">3박 252,207원 (조식 포함)</div>
+        <p class="pick-desc">15평 침실2+거실1 전용 출입구 독채 · 바닥난방 · 죽/아시안식 조식</p>
+        <a class="pick-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=1413007&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW&amp;detailFilters=29%7C1%7E29%7E1%7C2*29%7C2%7C1%7E29%7E2%7C1" target="_blank">트립닷컴 최저가 바로가기 ↗</a>
+      </div>
+      <div class="pick-card">
+        <div class="pick-label">저상형 할리우드 / 19평 넓은 거실</div>
+        <div class="pick-name">더포그레이스 / 다인리조트</div>
+        <div class="pick-price">3박 254,880원 / 128,535원~</div>
+        <p class="pick-desc">더포그레이스 저상 더블2개+범퍼가드 / 다인 18.8평 거실분리</p>
+        <a class="pick-link" href="https://www.yeogi.com/domestic-accommodations/6982?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">더포그레이스 ↗</a> &nbsp;|&nbsp;
+        <a class="pick-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=5006732&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">다인리조트 ↗</a>
+      </div>
+    </div>
+
+    <h2 class="green-bar">
+      2-A. 에어비앤비 진짜 단독 독채 5곳 (객실형 제외 · 30만 원 이하)
+      <span class="sub">청소비·수수료·세금 모두 포함된 3박 총액 (성인2+유아1)</span>
+    </h2>
+
+    <table class="green-head">
+      <thead>
+        <tr>
+          <th style="width: 18%;">숙소명 (클릭) / 지역</th>
+          <th style="width: 12%;">예약 링크</th>
+          <th style="width: 17%;">독채 검증 구분</th>
+          <th style="width: 14%;" class="num">3박 최종 총액</th>
+          <th style="width: 21%;">취침 구성 (온돌·저상·킹)</th>
+          <th style="width: 18%;">아기 편의 · 평점</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.airbnb.co.kr/rooms/21916681?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">스톤반</a>
+            <span class="region-sub">서귀포 성산읍</span>
+          </td>
+          <td><a class="badge b-airbnb" href="https://www.airbnb.co.kr/rooms/21916681?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">에어비앤비 ↗</a></td>
+          <td><span class="badge b-dok">100% 완전 독립</span><span class="region-sub">단층+200평 잔디마당</span></td>
+          <td class="num"><span class="price-strong">299,586원</span><span class="price-sub">1박 약 99,862원</span></td>
+          <td>침실1 퀸 + 침실2 <strong>바닥 저상형 퀸 매트리스</strong></td>
+          <td><strong>아기식탁의자·창문보호대</strong>·세탁기 (★4.78 / 276)</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.airbnb.co.kr/rooms/677363972797492258?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">산수가옥</a>
+            <span class="region-sub">제주시 한경면 고산</span>
+          </td>
+          <td><a class="badge b-airbnb" href="https://www.airbnb.co.kr/rooms/677363972797492258?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">에어비앤비 ↗</a></td>
+          <td><span class="badge b-dok">100% 완전 독립</span><span class="region-sub">단층 돌집·계단 X</span></td>
+          <td class="num"><span class="price-strong">275,620원</span><span class="price-sub">1박 약 91,873원</span></td>
+          <td>침실1 퀸 + 침실2 <strong>온돌방(요·이불)</strong></td>
+          <td><strong>세탁기+건조기 무료</strong>·울타리 마당 (★4.78 / 37)</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.airbnb.co.kr/rooms/1496734040657132936?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">와이하우스</a>
+            <span class="region-sub">제주시 조천읍</span>
+          </td>
+          <td><a class="badge b-airbnb" href="https://www.airbnb.co.kr/rooms/1496734040657132936?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">에어비앤비 ↗</a></td>
+          <td><span class="badge b-dok">100% 완전 독립</span><span class="region-sub">단층+단독 데크</span></td>
+          <td class="num"><span class="price-strong">282,072원</span><span class="price-sub">1박 약 94,024원</span></td>
+          <td><strong>킹침대 1개</strong> + 넓은 연결 원목 마루 바닥</td>
+          <td><strong>아기욕조·세탁/건조기</strong> <em>(수건 확인)</em> (★4.90 / 21)</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.airbnb.co.kr/rooms/19181723?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">애월의 정원</a>
+            <span class="region-sub">제주시 애월읍</span>
+          </td>
+          <td><a class="badge b-airbnb" href="https://www.airbnb.co.kr/rooms/19181723?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">에어비앤비 ↗</a></td>
+          <td>단독 목조주택 1채<span class="region-sub">호스트 옆 별도건물</span></td>
+          <td class="num"><span class="price-strong">174,000원</span><span class="price-sub">1박 58,000원</span></td>
+          <td>침실1 + 1층·복층 마루 요이불 3~4인 <em>(계단 주의)</em></td>
+          <td><strong>창문·콘센트·모서리 보호대</strong> (★4.89 / 202)</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.airbnb.co.kr/rooms/1298374209967922009?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">이안재 밖거리</a>
+            <span class="region-sub">제주시 구좌읍 종달</span>
+          </td>
+          <td><a class="badge b-airbnb" href="https://www.airbnb.co.kr/rooms/1298374209967922009?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">에어비앤비 ↗</a></td>
+          <td>단층 한옥 1채 단독<span class="region-sub">호스트 안거리 별도</span></td>
+          <td class="num"><span class="price-strong">229,375원</span><span class="price-sub">온돌침구 +2.5만</span></td>
+          <td>침실1 퀸 + 침실2 <strong>온돌방(요·이불)</strong></td>
+          <td>단층(계단X)·정수기·세탁기 (★4.78 / 65)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>
+      2-B. 추가 호텔·리조트 7곳 (넓은 바닥 · 저상형/침대가드 · 리조트 독채, 30만 원 이하)
+      <span class="sub">세금·봉사료 포함 3박 총액 (성인2+15개월 유아1 기준)</span>
+    </h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 19%;">숙소명 (클릭) / 지역</th>
+          <th style="width: 13%;">최저가 링크</th>
+          <th style="width: 16%;">유형 / 객실·면적</th>
+          <th style="width: 15%;" class="num">3박 총액 (1박)</th>
+          <th style="width: 19%;">침대·바닥·침대가드</th>
+          <th style="width: 18%;">조식 · 아기 편의</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.yeogi.com/domestic-accommodations/7532?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">제주 아이브호텔앤리조트</a>
+            <span class="region-sub">서귀포 영남동 (중산간)</span>
+          </td>
+          <td><a class="badge b-yeogi" href="https://www.yeogi.com/domestic-accommodations/7532?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">여기어때 ↗</a></td>
+          <td><strong>독립 세대(독채형)</strong><span class="region-sub">벨라 15평</span></td>
+          <td class="num"><span class="price-strong">93,930원</span><span class="price-sub">1박 31,310원</span></td>
+          <td>더블1 + 여유 바닥<br>층간소음 X (가드 문의)</td>
+          <td>전자레인지·취사·세탁실<br>조식포장(전복죽 9천)</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=5006732&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">다인리조트</a>
+            <span class="region-sub">제주시 애월읍</span>
+          </td>
+          <td><a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=5006732&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 ↗</a></td>
+          <td><strong>넓은 거실 분리형</strong><span class="region-sub">디럭스 트윈 18.8평</span></td>
+          <td class="num"><span class="price-strong">128,535원</span><span class="price-sub">일반가 232,701원</span></td>
+          <td>더블1+싱글1+62㎡ 거실<br>가드 미명시(문의 필요)</td>
+          <td>전자레인지·코인세탁<br>조식(만2세 이하 무료)</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.yeogi.com/domestic-accommodations/6982?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">제주 더포그레이스</a>
+            <span class="region-sub">서귀포 성산읍</span>
+          </td>
+          <td>
+            <a class="badge b-yeogi" href="https://www.yeogi.com/domestic-accommodations/6982?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">여기(저상) ↗</a>
+            <a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1701778&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank" style="margin-top:2px;">트립(일반) ↗</a>
+          </td>
+          <td><strong>저상 할리우드/키즈</strong><span class="region-sub">29.7㎡ (9평)</span></td>
+          <td class="num"><span class="price-strong">254,880원</span><span class="price-sub">트립 더블2개 144,000원</span></td>
+          <td><strong>저상 더블2개 붙임</strong><br>범퍼가드 후기(3면 문의)</td>
+          <td>공용주방·세탁/건조기<br>브런치 사전 11,000원</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=1274058&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">라온호텔 앤 리조트</a>
+            <span class="region-sub">제주시 한림 협재</span>
+          </td>
+          <td><a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=1274058&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 ↗</a></td>
+          <td><strong>여유 스위트형</strong><span class="region-sub">주니어스위트 13평</span></td>
+          <td class="num"><span class="price-strong">228,915원</span><span class="price-sub">일반가 282,513원</span></td>
+          <td>더블침대 2개 + 여유공간<br>가드 미명시(문의 필요)</td>
+          <td>실내 아쿠아풀·조식<br>(36개월 미만 무료)</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=1413007&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW&amp;detailFilters=29%7C1%7E29%7E1%7C2*29%7C2%7C1%7E29%7E2%7C1" target="_blank">아쿠아뷰티크</a>
+            <span class="region-sub">제주시 구좌 월정리</span>
+          </td>
+          <td><a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=1413007&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW&amp;detailFilters=29%7C1%7E29%7E1%7C2*29%7C2%7C1%7E29%7E2%7C1" target="_blank">트립닷컴 ↗</a></td>
+          <td><strong>프라이빗 독채+풀</strong><span class="region-sub">15평 침실2+거실1</span></td>
+          <td class="num"><span class="price-strong">252,207원</span><span class="price-sub">정가 265,206원</span></td>
+          <td>저상 평상형 퀸+침실2·거실<br>바닥난방 (전용 출입구)</td>
+          <td><span class="badge b-meal">조식 2인 포함</span>(죽 등)<br>전자레인지·공청기</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.yeogi.com/domestic-accommodations/6628?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">그라벨 호텔 제주</a>
+            <span class="region-sub">제주시 외도 (공항 인근)</span>
+          </td>
+          <td><a class="badge b-yeogi" href="https://www.yeogi.com/domestic-accommodations/6628?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">여기어때 ↗</a></td>
+          <td><strong>침대가드 공식 명시</strong><span class="region-sub">디럭스 트윈 8.3평</span></td>
+          <td class="num"><span class="price-strong">286,250원</span><span class="price-sub">정가 298,890원</span></td>
+          <td>더블1+싱글1<br><strong>가드 유선예약 필수</strong>(3면 문의)</td>
+          <td><strong>객실 내 정수기</strong>·온수풀<br>48개월 미만 조식 무료</td>
+        </tr>
+        <tr>
+          <td>
+            <a class="hotel-link" href="https://www.yeogi.com/domestic-accommodations/9949?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">제주팜파스리조트</a>
+            <span class="region-sub">제주시 조천 교래</span>
+          </td>
+          <td><a class="badge b-yeogi" href="https://www.yeogi.com/domestic-accommodations/9949?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">여기어때 ↗</a></td>
+          <td><strong>넓은 온돌거실 혼합</strong><span class="region-sub">19평 (62.8㎡)</span></td>
+          <td class="num"><span class="price-strong">295,200원</span><span class="price-sub">1박 98,400원</span></td>
+          <td>더블1 + <strong>개별 바닥난방 거실</strong><br>(침구추가 1박 1만)</td>
+          <td>평점 9.5·취사/전자레인지<br>밥솥·큰냉장고 완비</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- ==================== PAGE 3: PART 1 순수 온돌 호텔 상세 (1~6) ==================== -->
     <div class="page-break"></div>
 
     <h2>
-      2. 호텔별 상세 정보 &amp; 최저가 예약 링크 (1~6)
+      [상세 1] 순수 온돌방 호텔 상세 정보 &amp; 최저가 링크 (1~6)
       <span class="sub">진한 파란 버튼 = 해당 호텔 최저가 사이트 바로가기</span>
     </h2>
 
@@ -617,8 +870,8 @@
           <div>• 룸온리: <strong>3박 252,366원</strong> (1박 84,122원)</div>
         </div>
         <div class="card-meta">
-          <p><strong>조식:</strong> 해밀 레스토랑 한식·아시안 뷔페 (07:00~11:00, 현장가 24,000원 → 패키지 할인)</p>
-          <p><strong>특징:</strong> 23평 초대형 순수 온돌, 전자레인지·무료 주차, 디아넥스 온천 할인.</p>
+          <p><strong>조식:</strong> 해밀 한식·아시안 뷔페 (07:00~11:00, 15개월 무료 · 죽/미역국 제공)</p>
+          <p><strong>특징:</strong> 23평 초대형 순수 온돌, 객실 전자레인지·무료 주차, 디아넥스 온천 할인.</p>
         </div>
         <div class="card-links">
           <a class="link-btn primary" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1458633&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
@@ -658,13 +911,13 @@
           <span class="badge b-trip">트립닷컴 최저가</span>
         </div>
         <div class="card-prices">
-          <div><strong>온돌룸 (30㎡ · 9평)</strong> · 요이불 2세트 (저상 판재 구조)</div>
+          <div><strong>온돌룸 (30㎡ · 9평)</strong> · 요이불 2세트 (약 5cm 저상 판재)</div>
           <div>• 트립닷컴: <span class="price-strong">3박 144,231원</span> (1박 48,077원 · 12/11 무료취소)</div>
           <div>• 여기어때: <strong>3박 147,000원</strong> (1박 49,000원)</div>
         </div>
         <div class="card-meta">
           <p><strong>조식:</strong> 1층 라운지/식당에서 토스트·커피·차 <strong>무료 셀프 제공</strong></p>
-          <p><strong>참고:</strong> 일반 침대 프레임 없이 약 5cm 저상 원목 판재 위 요·이불 구성.</p>
+          <p><strong>참고:</strong> 5cm 저상 원목 판재 구조라 막 걷는 15개월 아기 발 걸림 주의.</p>
         </div>
         <div class="card-links">
           <a class="link-btn primary" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=7625656&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
@@ -686,7 +939,7 @@
           <div>• 룸온리: <strong>3박 246,591원</strong> (1박 82,197원)</div>
         </div>
         <div class="card-meta">
-          <p><strong>조식:</strong> 플로라 레스토랑 조식 뷔페 (07:00~10:00, 별도 1인 22,000~25,000원)</p>
+          <p><strong>조식:</strong> 플로라 조식 뷔페 (07:00~10:00, 36개월 이하 무료 / 성인 사전 22,000원)</p>
           <p><strong>특징:</strong> 함덕해변 바로 앞, 오션 온돌도 아고다 조식 2인 353,292원 가능.</p>
         </div>
         <div class="card-links">
@@ -744,11 +997,12 @@
       </div>
     </div>
 
+    <!-- ==================== PAGE 4: PART 1 순수 온돌 호텔 상세 (7~12) ==================== -->
     <div class="page-break"></div>
 
     <h2>
-      2. 호텔별 상세 정보 &amp; 최저가 예약 링크 (7~12)
-      <span class="sub">12개 숙소 전체 개별 최저가 예약 링크 제공</span>
+      [상세 2] 순수 온돌방 호텔 상세 정보 &amp; 최저가 링크 (7~12)
+      <span class="sub">Part 1 순수 온돌방 숙소 12곳 전체 개별 링크</span>
     </h2>
 
     <div class="detail-grid">
@@ -777,7 +1031,7 @@
       <div class="hotel-card">
         <div class="card-head">
           <div>
-            <h3 class="card-name">8. 그라벨 호텔 제주</h3>
+            <h3 class="card-name">8. 그라벨 호텔 제주 (온돌룸)</h3>
             <div class="card-region">제주시 외도 (이호테우 해변 차로 5분) · 평점 8.5</div>
           </div>
           <span class="badge b-booking">부킹닷컴 최저가</span>
@@ -788,8 +1042,8 @@
           <div>• 아고다 (12/9 무료취소): <strong>3박 295,959원</strong> (1박 98,653원)</div>
         </div>
         <div class="card-meta">
-          <p><strong>조식:</strong> 1인 25,000원 별도 이용이 조식포함가(44만 원대)보다 저렴</p>
-          <p><strong>특징:</strong> 평점 8.5의 탄탄한 4성급 컨디션, 제주시 서쪽/애월 이동 편리.</p>
+          <p><strong>조식:</strong> 48개월 미만 무료 · 성인 별도 이용이 조식포함가보다 유리</p>
+          <p><strong>특징:</strong> 평점 8.5의 4성급 컨디션, 객실 정수기, 제주시 서쪽 이동 편리.</p>
         </div>
         <div class="card-links">
           <a class="link-btn primary" href="https://www.booking.com/hotel/kr/grabel-jeju.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">★ 최저가 예약 (부킹닷컴) ↗</a>
@@ -882,17 +1136,287 @@
       </div>
     </div>
 
+    <!-- ==================== PAGE 5: PART 2 에어비앤비 진짜 단독 독채 5곳 상세 ==================== -->
+    <div class="page-break"></div>
+
+    <h2 class="green-bar">
+      [상세 3] 에어비앤비 '진짜 단독 독채' 5곳 상세 &amp; 예약 링크
+      <span class="sub">객실형 전부 제외 · 청소비/수수료 포함 3박 30만 원 이하</span>
+    </h2>
+
+    <div class="detail-grid">
+      <div class="hotel-card airbnb-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">A1. 스톤반 (100% 완전 독립 단독주택)</h3>
+            <div class="card-region">서귀포시 성산읍 (표선 차량 5~10분) · ★ 4.78 (후기 276개)</div>
+          </div>
+          <span class="badge b-airbnb">아기용품 최상</span>
+        </div>
+        <div class="card-prices">
+          <div>• 3박 최종 총액: <span class="price-strong">299,586원</span> (청소비·수수료·세금 포함)</div>
+          <div>• 침실 2개: 퀸 침대 1개 + <strong>바닥 저상형 퀸 매트리스 1개</strong></div>
+        </div>
+        <div class="card-meta">
+          <p><strong>독채 근거:</strong> 200평 잔디밭 위 단층 단독주택 1채 전체 한 팀만 단독 사용(울타리 마당).</p>
+          <p><strong>아기 편의:</strong> <strong>유아용 식탁의자, 창문 보호대</strong>, 주방/전자레인지/밥솥, 세탁기, 무료주차.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn airbnb" href="https://www.airbnb.co.kr/rooms/21916681?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">★ 에어비앤비 예약 페이지 ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card airbnb-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">A2. 산수가옥 (100% 완전 독립 단층 돌집)</h3>
+            <div class="card-region">제주시 한경면 고산리 · ★ 4.78 (후기 37개)</div>
+          </div>
+          <span class="badge b-airbnb">온돌+건조기</span>
+        </div>
+        <div class="card-prices">
+          <div>• 3박 최종 총액: <span class="price-strong">275,620원</span> (할인·수수료·세금 포함, 미취학 무료)</div>
+          <div>• 침실 2개: 안방 퀸 1개 + <strong>침실2 온돌방(요·이불 1세트)</strong></div>
+        </div>
+        <div class="card-meta">
+          <p><strong>독채 근거:</strong> 빨간 지붕 시골 돌집 단층 1채 단독 사용(계단 X, 울타리 잔디 뒷마당).</p>
+          <p><strong>아기 편의:</strong> <strong>세탁기+건조기 무료</strong>, 주방/전자레인지/밥솥, 무료주차 2대, 세스코 방역.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn airbnb" href="https://www.airbnb.co.kr/rooms/677363972797492258?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">★ 에어비앤비 예약 페이지 ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card airbnb-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">A3. 와이하우스 (100% 완전 독립 단독주택)</h3>
+            <div class="card-region">제주시 조천읍 · ★ 4.90 (후기 21개, 가족 최고평점)</div>
+          </div>
+          <span class="badge b-airbnb">아기욕조+킹</span>
+        </div>
+        <div class="card-prices">
+          <div>• 3박 최종 총액: <span class="price-strong">282,072원</span> (난방비·가스비·수수료 모두 포함)</div>
+          <div>• 구성: <strong>킹사이즈 침대 1개</strong> + 넓은 연결 원목 마루(단층)</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>독채 근거:</strong> 단층 단독주택 1채 전체 + 전용 데크·마당(호스트 타 숙소 없음).</p>
+          <p><strong>아기 편의:</strong> <strong>아기 욕조, 세탁기+건조기</strong>, 전자레인지/밥솥. <em>(수건 지참 여부 사전 확인)</em></p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn airbnb" href="https://www.airbnb.co.kr/rooms/1496734040657132936?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">★ 에어비앤비 예약 페이지 ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card airbnb-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">A4. 애월의 정원 (단독 목조주택 1채)</h3>
+            <div class="card-region">제주시 애월읍 애월리 · ★ 4.89 (후기 202개, 게스트 선호)</div>
+          </div>
+          <span class="badge b-airbnb">독채 최저가</span>
+        </div>
+        <div class="card-prices">
+          <div>• 3박 최종 총액: <span class="price-strong">174,000원</span> (1박 58,000원 · 수수료·세금 포함)</div>
+          <div>• 구성: 침실1 + 1층·복층 마루 바닥 요·이불 3~4인분 공간</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>독채 구분:</strong> 방갈로 목조주택 1채 단독 사용 <em>(단, 옆 별도 주택에 호스트 가족·반려견 거주)</em>.</p>
+          <p><strong>아기 편의:</strong> <strong>창문·콘센트·모서리 보호대</strong>, 세탁기/전자레인지. <em>(복층 계단 주의 필요)</em></p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn airbnb" href="https://www.airbnb.co.kr/rooms/19181723?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">★ 에어비앤비 예약 페이지 ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card airbnb-card" style="grid-column: 1 / -1;">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">A5. 이안재 밖거리 (단층 전통 한옥 1채 단독 + 온돌방)</h3>
+            <div class="card-region">제주시 구좌읍 종달리 · ★ 4.78 (후기 65개)</div>
+          </div>
+          <span class="badge b-airbnb">한옥 단층 독채</span>
+        </div>
+        <div class="card-prices">
+          <div>• 3박 최종 총액: <span class="price-strong">229,375원</span> (할인·수수료·세금 포함 · 유아 무료 / 침실2 온돌 침구 추가 시 +25,000원 → 총 254,375원)</div>
+          <div>• 침실 2개: 침실1 퀸 침대 1개 + <strong>침실2 온돌방(요·이불)</strong> · 단층(계단 없음) · 전용 꽃정원·그네</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>독채 구분 &amp; 편의:</strong> 200년 전통 가옥 중 독립된 '밖거리' 1채 단독 사용 <em>(호스트 가족은 옆 안거리 별도 건물 거주, 타 게스트 없음)</em>. 정수기·전자레인지·가스레인지·세탁기·지열 난방·무료 주차.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn airbnb" href="https://www.airbnb.co.kr/rooms/1298374209967922009?adults=2&amp;check_in=2026-12-12&amp;check_out=2026-12-15&amp;infants=1" target="_blank">★ 에어비앤비 예약 페이지 ↗</a>
+        </div>
+      </div>
+    </div>
+
     <div class="note-box">
-      <h3>예약 전 확인 사항 &amp; PDF 링크 이용 팁</h3>
+      <h3>15개월 아기 동반 · 에어비앤비 &amp; 3면 침대가드 핵심 체크</h3>
       <ul>
-        <li><strong>링크가 안 눌릴 때:</strong> GitHub <code>blob</code> 미리보기 화면은 보안 정책상 PDF 내부 링크 클릭이 차단됩니다. <strong>https://momcast.github.io/jeju-ondol-hotels-2026/jeju-ondol-hotels-2026-12.pdf</strong> (또는 웹 페이지)로 열거나 파일을 다운로드해 열어주세요.</li>
-        <li><strong>세금·봉사료 포함 기준:</strong> 아고다는 화면 큰 금액이 세전 가격이며, 본 문서의 모든 금액은 세금·수수료가 포함된 최종 결제 기준입니다.</li>
-        <li><strong>잔여 객실 임박:</strong> 온돌 객실은 수가 적어 대부분 잔여 1~2실 상태이며, 조회 시점(2026-12-08) 이후 가격과 잔여 수량이 실시간 변동될 수 있습니다.</li>
+        <li><strong>완전 독립 독채 기준:</strong> A1 스톤반 · A2 산수가옥 · A3 와이하우스는 호스트와 타 게스트가 아예 없는 100% 독립 단독주택입니다.</li>
+        <li><strong>킹침대 + 3면 침대가드 현실 체크:</strong> 3박 30만 원 이하 제주 호텔 중 3면 가드를 플랫폼에 확정 명시한 곳은 없었습니다(대형 5성급·리조트는 34~108만 원대). 다음 페이지의 <strong>더포그레이스(저상 할리우드+범퍼가드)</strong>·<strong>그라벨 호텔(침대가드 유선예약)</strong>에 3면 설치 여부를 사전 전화 확인하시거나, 단층 온돌·저상 독채를 추천합니다.</li>
       </ul>
     </div>
 
+    <!-- ==================== PAGE 6: PART 2 추가 호텔·리조트 7곳 상세 ==================== -->
+    <div class="page-break"></div>
+
+    <h2>
+      [상세 4] 추가 호텔·리조트 7곳 상세 &amp; 최저가 예약 링크 (30만 원 이하)
+      <span class="sub">저상형·침대가드 · 넓은 거실 분리형 · 리조트 독채</span>
+    </h2>
+
+    <div class="detail-grid">
+      <div class="hotel-card extra-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">B1. 제주 더포그레이스 호텔 앤 리조트</h3>
+            <div class="card-region">서귀포시 성산읍 · 평점 8.8 (후기 3,835개)</div>
+          </div>
+          <span class="badge b-yeogi">저상 할리우드</span>
+        </div>
+        <div class="card-prices">
+          <div>• 여기어때 <strong>디럭스 할리우드(저상 더블2개 붙임)</strong>: <span class="price-strong">3박 254,880원</span></div>
+          <div>• 여기어때 <strong>프리미어 키즈</strong>: <strong>3박 283,200원</strong> / 트립 더블2개: <strong>144,000원</strong></div>
+        </div>
+        <div class="card-meta">
+          <p><strong>침대가드:</strong> 투숙객 후기상 <strong>범퍼가드 대여 확인</strong> (3면 가능 여부는 +82-64-797-7700 사전 문의).</p>
+          <p><strong>아기 편의:</strong> 각 층 공용주방(전자레인지), 코인세탁/건조기, 브런치(08~11시, 사전 11,000원).</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn green" href="https://www.yeogi.com/domestic-accommodations/6982?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">★ 여기어때(저상/키즈) ↗</a>
+          <a class="link-btn" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1701778&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴(더블2개) ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card extra-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">B2. 아쿠아뷰티크 (월정리 프라이빗 독채)</h3>
+            <div class="card-region">제주시 구좌읍 월정리 (해변 500m) · 평점 8.5</div>
+          </div>
+          <span class="badge b-trip">조식2인+독채</span>
+        </div>
+        <div class="card-prices">
+          <div>• 트립닷컴 <strong>오션뷰 더블룸(프라이빗 풀 · 15평)</strong>: <span class="price-strong">3박 252,207원</span></div>
+          <div>• 정가 265,206원 (<strong>조식 2인 포함</strong> · 환불 불가)</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>구조:</strong> 침실2+거실1 전용 출입구 독채, 저상 평상형 퀸 + 바닥난방(추가 침실·거실 바닥 활용).</p>
+          <p><strong>아기 편의:</strong> 조식(죽/아시안식) 포함, 객실 전자레인지·공기청정기·무료 전용 주차.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn green" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=1413007&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW&amp;detailFilters=29%7C1%7E29%7E1%7C2*29%7C2%7C1%7E29%7E2%7C1" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card extra-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">B3. 다인리조트 (18.8평 거실 분리형)</h3>
+            <div class="card-region">제주시 애월읍 · 평점 8.0 (2022 리모델링)</div>
+          </div>
+          <span class="badge b-trip">초가성비 대형</span>
+        </div>
+        <div class="card-prices">
+          <div>• 트립닷컴 <strong>디럭스 트윈룸 (62㎡ · 18.8평)</strong>: <span class="price-strong">3박 128,535원</span></div>
+          <div>• 첫 예약 특가 기준 (일반가 <strong>232,701원</strong>도 30만 원 이하)</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>구조:</strong> 더블1+싱글1 + 거실·주방 분리된 넓은 바닥 공간(침대가드 사전 문의: +82-64-799-2600).</p>
+          <p><strong>아기 편의:</strong> 객실 전자레인지, 코인세탁/건조기, 조식 뷔페(만 2세 이하 무료, 성인 29,900원).</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn green" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=5006732&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card extra-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">B4. 제주팜파스리조트 (19평 온돌거실)</h3>
+            <div class="card-region">제주시 조천읍 교래리 · 평점 9.5 (후기 547개)</div>
+          </div>
+          <span class="badge b-yeogi">평점 9.5 대형</span>
+        </div>
+        <div class="card-prices">
+          <div>• 여기어때 <strong>19평 [룸온리] (62.8㎡)</strong>: <span class="price-strong">3박 295,200원</span> (1박 98,400원)</div>
+          <div>• 5세 미만 무료 · 바닥 침구 1채 추가 시 1박 10,000원</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>구조:</strong> 더블1 + <strong>개별 보일러 바닥난방 거실·주방 분리형</strong>으로 바닥 생활 최적.</p>
+          <p><strong>아기 편의:</strong> 전자레인지·전기밥솥·인덕션·큰 냉장고·식탁 완비 (조식 미운영, 20시 이후 사전연락).</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn green" href="https://www.yeogi.com/domestic-accommodations/9949?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">★ 최저가 예약 (여기어때) ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card extra-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">B5. 그라벨 호텔 제주 (침대가드 명시)</h3>
+            <div class="card-region">제주시 외도일동 (공항 인근) · 평점 9.2 (4성급)</div>
+          </div>
+          <span class="badge b-yeogi">침대가드 공식</span>
+        </div>
+        <div class="card-prices">
+          <div>• 여기어때 <strong>디럭스 트윈 (27.4㎡, 12시 체크아웃)</strong>: <span class="price-strong">3박 286,250원</span></div>
+          <div>• 정가 298,890원 (잔여 1실 · 48개월 미만 투숙·조식 무료)</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>침대가드:</strong> <strong>"침대 가드 사전 유선 예약 필수"</strong> 공식 명시 (3면 가능 여부는 064-740-8000 확인).</p>
+          <p><strong>아기 편의:</strong> <strong>객실 내 정수기</strong>, 루프탑 온수풀, 조식 뷔페(성인 사전 20,000원).</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn green" href="https://www.yeogi.com/domestic-accommodations/6628?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">★ 최저가 예약 (여기어때) ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card extra-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">B6. 라온호텔 앤 리조트 제주</h3>
+            <div class="card-region">제주시 한림읍 협재리 · 평점 8.5~8.9</div>
+          </div>
+          <span class="badge b-trip">13평 스위트</span>
+        </div>
+        <div class="card-prices">
+          <div>• 트립닷컴 <strong>주니어 스위트 가든 (13평, 더블 2개)</strong>: <span class="price-strong">3박 228,915원</span></div>
+          <div>• 일반가 282,513원 / 여기어때 294,500원</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>구조:</strong> 43~48㎡ 여유 스위트형 (침대가드 사전 문의: +82-64-796-3300).</p>
+          <p><strong>아기 편의:</strong> 조식 뷔페(성인 사전 15,000원, 화 휴무)·실내 아쿠아풀 (<strong>36개월 미만 무료</strong>).</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn green" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=1274058&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=1&amp;ages=1&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
+          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/7537?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">여기어때 ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card extra-card" style="grid-column: 1 / -1;">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">B7. 제주 아이브호텔앤리조트 (15평 독립 세대 독채형 초저가)</h3>
+            <div class="card-region">서귀포시 영남동 (중산간, 서귀포자연휴양림 차량 9분) · 평점 8.8 (후기 1,900개)</div>
+          </div>
+          <span class="badge b-yeogi">3박 9만 원대</span>
+        </div>
+        <div class="card-prices">
+          <div>• 여기어때 <strong>벨라 [룸온리] (15평 · 49.6㎡)</strong>: <span class="price-strong">3박 93,930원</span> (1박 31,310원 · 잔여 1실 · 6세 미만 1명 무료)</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>구조 &amp; 편의:</strong> 더블1 + 식탁·여유 바닥의 <strong>층간소음 없는 독립 세대</strong>. 객실 내 전자레인지·전기밥솥·조리도구(간단 취사), 지하1층 세탁실, 조식 포장(전복죽 9,000원). <em>(중산간 외진 위치로 자차·장보기 권장)</em></p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn green" href="https://www.yeogi.com/domestic-accommodations/7532?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=3" target="_blank">★ 최저가 예약 (여기어때) ↗</a>
+        </div>
+      </div>
+    </div>
+
     <div class="footer">
-      Generated on 2026-12-08 · Jeju Island Ondol Hotel Price Comparison (2026.12.12 ~ 2026.12.15, 3 Nights, 2 Adults)
+      Updated on 2026-12-08 · Jeju Island Baby-Friendly Ondol, Real Dokchae &amp; Resort Comparison (2026.12.12 ~ 2026.12.15, 3 Nights, 2 Adults + 15m Baby)
     </div>
   </div>
 </body>
