@@ -7,7 +7,7 @@
   <style>
     @page {
       size: A4 portrait;
-      margin: 9mm 10mm 10mm 10mm;
+      margin: 8.5mm 9.5mm 9.5mm 9.5mm;
     }
 
     * {
@@ -22,22 +22,22 @@
       font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
       color: #1e293b;
       background: #f8fafc;
-      font-size: 10pt;
-      line-height: 1.42;
+      font-size: 9.8pt;
+      line-height: 1.4;
       word-break: keep-all;
     }
 
     .page-wrap {
-      max-width: 920px;
+      max-width: 940px;
       margin: 0 auto;
       background: #ffffff;
-      padding: 24px 28px 32px;
+      padding: 22px 26px 30px;
     }
 
     @media print {
       body {
         background: #ffffff;
-        font-size: 9.2pt;
+        font-size: 8.8pt;
       }
       .page-wrap {
         max-width: none;
@@ -60,12 +60,13 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 10px;
       background: #0f172a;
       color: #ffffff;
       padding: 10px 16px;
       border-radius: 10px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       font-size: 13px;
     }
 
@@ -89,8 +90,8 @@
       background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
       color: #ffffff;
       border-radius: 12px;
-      padding: 14px 18px;
-      margin-bottom: 11px;
+      padding: 13px 18px;
+      margin-bottom: 10px;
     }
 
     .hero-tag {
@@ -98,22 +99,22 @@
       background: rgba(255, 255, 255, 0.16);
       border: 1px solid rgba(255, 255, 255, 0.25);
       color: #e0f2fe;
-      font-size: 8pt;
+      font-size: 7.8pt;
       font-weight: 700;
       padding: 2px 9px;
       border-radius: 999px;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
 
     .hero h1 {
-      margin: 0 0 4px 0;
-      font-size: 16pt;
+      margin: 0 0 3px 0;
+      font-size: 15.5pt;
       letter-spacing: -0.3px;
       line-height: 1.2;
     }
 
     .hero-meta {
-      font-size: 8.3pt;
+      font-size: 8.1pt;
       color: #dbeafe;
       margin: 0;
     }
@@ -122,7 +123,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .pick-card {
@@ -133,73 +134,71 @@
       background: #f8fafc;
     }
 
-    .pick-card.green {
-      border-top-color: #059669;
-    }
-
-    .pick-card.amber {
-      border-top-color: #d97706;
-    }
+    .pick-card.green { border-top-color: #059669; }
+    .pick-card.amber { border-top-color: #d97706; }
 
     .pick-label {
-      font-size: 8pt;
+      font-size: 7.6pt;
       font-weight: 700;
       color: #2563eb;
-      margin-bottom: 4px;
+      margin-bottom: 2px;
     }
 
-    .pick-card.green .pick-label {
-      color: #059669;
-    }
-
-    .pick-card.amber .pick-label {
-      color: #b45309;
-    }
+    .pick-card.green .pick-label { color: #059669; }
+    .pick-card.amber .pick-label { color: #b45309; }
 
     .pick-name {
-      font-size: 11pt;
+      font-size: 10.2pt;
       font-weight: 700;
       color: #0f172a;
-      margin: 0 0 4px 0;
+      margin: 0 0 2px 0;
     }
 
     .pick-price {
-      font-size: 10pt;
+      font-size: 9.2pt;
       font-weight: 700;
       color: #dc2626;
-      margin: 0 0 4px 0;
+      margin: 0 0 3px 0;
     }
 
     .pick-desc {
-      font-size: 8.2pt;
+      font-size: 7.6pt;
       color: #475569;
-      margin: 0;
+      margin: 0 0 5px 0;
+    }
+
+    .pick-link {
+      display: inline-block;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1d4ed8;
+      text-decoration: underline;
     }
 
     h2 {
-      font-size: 11.5pt;
+      font-size: 11.2pt;
       color: #0f172a;
-      margin: 12px 0 7px 0;
+      margin: 10px 0 6px 0;
       padding-bottom: 4px;
       border-bottom: 2px solid #0f172a;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 10px;
+      gap: 8px;
     }
 
     h2 span.sub {
-      font-size: 7.8pt;
+      font-size: 7.6pt;
       font-weight: 400;
-      color: #64748b;
+      color: #475569;
       white-space: nowrap;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 7.8pt;
-      margin-bottom: 8px;
+      font-size: 7.6pt;
+      margin-bottom: 6px;
     }
 
     thead th {
@@ -207,16 +206,16 @@
       color: #ffffff;
       font-weight: 700;
       text-align: left;
-      padding: 5.5px 6px;
+      padding: 5px 5.5px;
       border: 1px solid #0f172a;
       white-space: nowrap;
     }
 
     tbody td {
-      padding: 4.8px 6px;
+      padding: 4.3px 5.5px;
       border: 1px solid #cbd5e1;
       vertical-align: middle;
-      line-height: 1.32;
+      line-height: 1.28;
     }
 
     tbody tr:nth-child(even) {
@@ -228,14 +227,15 @@
       white-space: nowrap;
     }
 
-    .hotel-title {
+    a.hotel-link {
       font-weight: 700;
-      color: #0f172a;
+      color: #1d4ed8;
+      text-decoration: underline;
     }
 
     .region-sub {
       display: block;
-      font-size: 7.5pt;
+      font-size: 7.1pt;
       color: #64748b;
       font-weight: 400;
     }
@@ -247,36 +247,47 @@
 
     .price-sub {
       display: block;
-      font-size: 7.4pt;
+      font-size: 7pt;
       color: #64748b;
     }
 
     .badge {
       display: inline-block;
-      font-size: 7.4pt;
+      font-size: 7.1pt;
       font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 5px;
+      padding: 2px 5.5px;
+      border-radius: 4px;
       white-space: nowrap;
+      text-decoration: none;
     }
 
-    .b-trip { background: #dbeafe; color: #1e40af; }
-    .b-agoda { background: #fce7f3; color: #9d174d; }
-    .b-booking { background: #e0e7ff; color: #3730a3; }
-    .b-yeogi { background: #fee2e2; color: #991b1b; }
+    a.badge {
+      text-decoration: underline;
+    }
+
+    .b-trip { background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; }
+    .b-agoda { background: #fce7f3; color: #9d174d; border: 1px solid #f9a8d4; }
+    .b-booking { background: #e0e7ff; color: #3730a3; border: 1px solid #a5b4fc; }
+    .b-yeogi { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
     .b-free { background: #d1fae5; color: #065f46; }
     .b-meal { background: #fef3c7; color: #92400e; }
+
+    .table-tip {
+      font-size: 7.4pt;
+      color: #475569;
+      margin: 2px 0 0 0;
+    }
 
     .detail-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
+      gap: 8px;
     }
 
     .hotel-card {
       border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      padding: 11px 13px;
+      border-radius: 9px;
+      padding: 9px 11px;
       background: #ffffff;
     }
 
@@ -284,98 +295,104 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 8px;
-      margin-bottom: 6px;
-      padding-bottom: 6px;
+      gap: 6px;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
       border-bottom: 1px solid #e2e8f0;
     }
 
     .card-name {
-      font-size: 10.5pt;
+      font-size: 9.8pt;
       font-weight: 700;
       color: #0f172a;
       margin: 0;
     }
 
+    .card-name a {
+      color: #0f172a;
+      text-decoration: none;
+    }
+
     .card-region {
-      font-size: 8pt;
+      font-size: 7.5pt;
       color: #64748b;
-      margin-top: 2px;
+      margin-top: 1px;
     }
 
     .card-prices {
       background: #f8fafc;
-      border-radius: 7px;
-      padding: 7px 9px;
-      margin-bottom: 7px;
-      font-size: 8.4pt;
-    }
-
-    .card-prices div {
-      margin-bottom: 2px;
-    }
-
-    .card-prices div:last-child {
-      margin-bottom: 0;
+      border-radius: 6px;
+      padding: 5.5px 8px;
+      margin-bottom: 5px;
+      font-size: 8pt;
+      line-height: 1.35;
     }
 
     .card-meta {
-      font-size: 8.1pt;
+      font-size: 7.7pt;
       color: #334155;
-      margin: 0 0 7px 0;
+      margin: 0 0 6px 0;
+      line-height: 1.34;
     }
 
     .card-meta p {
-      margin: 0 0 3px 0;
+      margin: 0 0 2px 0;
     }
 
     .card-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 5px;
     }
 
     .link-btn {
       display: inline-block;
-      font-size: 7.8pt;
+      font-size: 7.6pt;
       font-weight: 700;
       color: #1d4ed8;
       background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      text-decoration: none;
+      border: 1px solid #93c5fd;
+      text-decoration: underline;
       padding: 3px 8px;
-      border-radius: 6px;
+      border-radius: 5px;
+    }
+
+    .link-btn.primary {
+      color: #ffffff;
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      text-decoration: none;
     }
 
     .note-box {
-      margin-top: 14px;
+      margin-top: 10px;
       background: #fffbeb;
       border: 1px solid #fcd34d;
-      border-radius: 10px;
-      padding: 11px 14px;
-      font-size: 8.3pt;
+      border-radius: 9px;
+      padding: 9px 12px;
+      font-size: 7.8pt;
       color: #78350f;
     }
 
     .note-box h3 {
-      margin: 0 0 5px 0;
-      font-size: 9.5pt;
+      margin: 0 0 4px 0;
+      font-size: 8.8pt;
       color: #92400e;
     }
 
     .note-box ul {
       margin: 0;
-      padding-left: 16px;
+      padding-left: 15px;
     }
 
     .note-box li {
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .footer {
-      margin-top: 12px;
+      margin-top: 8px;
       text-align: center;
-      font-size: 7.8pt;
+      font-size: 7.3pt;
       color: #64748b;
     }
   </style>
@@ -383,7 +400,7 @@
 <body>
   <div class="page-wrap">
     <div class="web-bar no-print">
-      <div><strong>제주도 순수 온돌방 숙소 비교 리포트</strong> (2026.12.12~12.15)</div>
+      <div><strong>제주도 순수 온돌방 숙소 비교 리포트</strong> (2026.12.12~12.15 · 클릭 시 최저가 사이트 이동)</div>
       <div>
         <a href="jeju-ondol-hotels-2026-12.pdf" target="_blank">PDF 바로 열기</a>
         <a href="jeju-ondol-hotels-2026-12.pdf" download class="secondary">PDF 다운로드</a>
@@ -394,7 +411,7 @@
       <div class="hero-tag">2026.12.12(토) ~ 12.15(화) · 3박 4일 · 성인 2인 기준</div>
       <h1>제주도 가성비 순수 온돌방 숙소 가격 비교</h1>
       <p class="hero-meta">
-        침대 없는 바닥 요·이불 객실만 선별 · 4개 플랫폼(아고다·트립닷컴·부킹닷컴·여기어때) 실시간 조회 · 세금 및 봉사료 포함 최종가 기준 (2026-12-08 조사)
+        침대 없는 바닥 요·이불 객실만 선별 · 4개 플랫폼(아고다·트립닷컴·부킹닷컴·여기어때) 실시간 조회 · 세금·봉사료 포함 최종가 (2026-12-08)
       </p>
     </div>
 
@@ -403,130 +420,172 @@
         <div class="pick-label">조식 뷔페 + 23평 넓은 온돌 1위</div>
         <div class="pick-name">루체빌 (중문/안덕)</div>
         <div class="pick-price">조식 2인 3박 316,050원</div>
-        <p class="pick-desc">트립닷컴 최저가 (1박 105,350원) · 여기어때 대비 12.2만 원 저렴 · 평점 9.1</p>
+        <p class="pick-desc">트립닷컴 최저가 (1박 105,350원) · 여기어때 대비 12.2만 원 저렴</p>
+        <a class="pick-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1458633&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 최저가 바로가기 ↗</a>
       </div>
       <div class="pick-card green">
         <div class="pick-label">초가성비 + 무료 간편 조식</div>
         <div class="pick-name">제주스카이호텔 (한림/애월)</div>
         <div class="pick-price">3박 144,231원 (1박 48,077원)</div>
-        <p class="pick-desc">트립닷컴 최저가 · 12/11 무료취소 · 토스트/커피 무료 제공 · 평점 8.9~9.5</p>
+        <p class="pick-desc">트립닷컴 최저가 · 12/11 무료취소 · 토스트/커피 무료 제공</p>
+        <a class="pick-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=7625656&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 최저가 바로가기 ↗</a>
       </div>
       <div class="pick-card amber">
         <div class="pick-label">제주시내 + 조식 포함 1박 9만 원대</div>
         <div class="pick-name">신신호텔 제주시티 (제주시)</div>
         <div class="pick-price">조식 2인 3박 286,764원</div>
-        <p class="pick-desc">아고다 최저가 (1박 95,588원) · 공항 6km · 룸온리는 부킹닷컴 227,775원</p>
+        <p class="pick-desc">아고다 최저가 (1박 95,588원) · 공항 6km · 룸온리 부킹 227,775원</p>
+        <a class="pick-link" href="https://www.agoda.com/ko-kr/jeju-shangrila-hotel_2/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;filterBenefits=78322&amp;syncIds=78322&amp;los=3" target="_blank">아고다(조식) 바로가기 ↗</a>
       </div>
     </div>
 
     <h2>
-      1. 전체 숙소 최저가 한눈에 비교 (12곳)
-      <span class="sub">모든 금액은 세금·봉사료 포함 3박 총액 (괄호 안 1박 평균)</span>
+      1. 전체 12개 숙소 최저가 비교 &amp; 바로가기
+      <span class="sub">숙소명 또는 최저가 링크를 클릭하면 12/12~12/15 예약 페이지로 바로 이동합니다</span>
     </h2>
 
     <table>
       <thead>
         <tr>
-          <th style="width: 19%;">숙소명 / 지역</th>
-          <th style="width: 11%;">최저가 플랫폼</th>
-          <th style="width: 16%;" class="num">룸온리 (3박 / 1박)</th>
+          <th style="width: 19%;">숙소명 (클릭) / 지역</th>
+          <th style="width: 14%;">최저가 링크</th>
+          <th style="width: 15%;" class="num">룸온리 (3박 / 1박)</th>
           <th style="width: 18%;" class="num">조식 2인 포함 / 조식 안내</th>
           <th style="width: 13%;">무료취소·잔여</th>
-          <th style="width: 23%;">타 플랫폼 비교 (3박 총액)</th>
+          <th style="width: 21%;">타 플랫폼 비교 (3박 총액)</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><span class="hotel-title">하루 호텔</span><span class="region-sub">서귀포 올레시장</span></td>
-          <td><span class="badge b-trip">트립닷컴</span></td>
+          <td>
+            <a class="hotel-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=125732279&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">하루 호텔</a>
+            <span class="region-sub">서귀포 올레시장</span>
+          </td>
+          <td><a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=125732279&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 ↗</a></td>
           <td class="num"><span class="price-strong">125,262원</span><span class="price-sub">1박 41,755원</span></td>
           <td class="num">조식 미운영</td>
           <td>잔여 1실<br>취소수수료 있음</td>
           <td>전 플랫폼 순수 온돌 최저가</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">제주스카이호텔</span><span class="region-sub">제주시 한림/애월</span></td>
-          <td><span class="badge b-trip">트립닷컴</span></td>
+          <td>
+            <a class="hotel-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=7625656&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">제주스카이호텔</a>
+            <span class="region-sub">제주시 한림/애월</span>
+          </td>
+          <td><a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=7625656&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 ↗</a></td>
           <td class="num"><span class="price-strong">144,231원</span><span class="price-sub">1박 48,077원</span></td>
           <td class="num"><span class="badge b-free">무료 간편 조식</span><span class="price-sub">토스트·커피 셀프</span></td>
           <td>12/11 무료취소<br>잔여 1~2실</td>
           <td>여기어때 147,000원<br>아고다·부킹 온돌 미판매</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">제주 호텔 더엠</span><span class="region-sub">서귀포 시내</span></td>
-          <td><span class="badge b-agoda">아고다</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.agoda.com/ko-kr/jeju-hotel-the-m/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">제주 호텔 더엠</a>
+            <span class="region-sub">서귀포 시내</span>
+          </td>
+          <td><a class="badge b-agoda" href="https://www.agoda.com/ko-kr/jeju-hotel-the-m/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">아고다 ↗</a></td>
           <td class="num"><span class="price-strong">161,850원</span><span class="price-sub">1박 53,950원</span></td>
           <td class="num">유료 1인 15,000원<span class="price-sub">한라산 레스토랑</span></td>
           <td>잔여 1실<br>연박할인</td>
           <td>여기어때 171,000원<br>트립·부킹 온돌 없음/매진</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">호텔 윈스토리</span><span class="region-sub">서귀포 올레시장</span></td>
-          <td><span class="badge b-yeogi">여기어때</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.yeogi.com/domestic-accommodations/54280?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">호텔 윈스토리</a>
+            <span class="region-sub">서귀포 올레시장</span>
+          </td>
+          <td><a class="badge b-yeogi" href="https://www.yeogi.com/domestic-accommodations/54280?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">여기어때 ↗</a></td>
           <td class="num"><span class="price-strong">198,000원</span><span class="price-sub">1박 66,000원</span></td>
           <td class="num">제휴 1인 10,000원<span class="price-sub">외부 세미 뷔페</span></td>
           <td>잔여 2실<br>세탁기·전자레인지</td>
-          <td>아고다 241,050원 · 부킹 267,525원<br>트립 온돌 없음</td>
+          <td>아고다 241,050원<br>부킹 267,525원</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">신신호텔 제주시티</span><span class="region-sub">제주시내 (공항 6km)</span></td>
-          <td><span class="badge b-booking">부킹(룸)</span> <span class="badge b-agoda">아고다(조식)</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.agoda.com/ko-kr/jeju-shangrila-hotel_2/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;filterBenefits=78322&amp;syncIds=78322&amp;los=3" target="_blank">신신호텔 제주시티</a>
+            <span class="region-sub">제주시내 (공항 6km)</span>
+          </td>
+          <td>
+            <a class="badge b-booking" href="https://www.booking.com/hotel/kr/jeju-shangrila.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">부킹(룸) ↗</a>
+            <a class="badge b-agoda" href="https://www.agoda.com/ko-kr/jeju-shangrila-hotel_2/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;filterBenefits=78322&amp;syncIds=78322&amp;los=3" target="_blank" style="margin-top:2px;">아고다(조식) ↗</a>
+          </td>
           <td class="num"><span class="price-strong">227,775원</span><span class="price-sub">1박 75,925원</span></td>
           <td class="num"><span class="price-strong">286,764원</span> <span class="badge b-meal">조식2인</span><span class="price-sub">1박 95,588원 (환불불가)</span></td>
-          <td>부킹 12/9 무료취소<br>아고다 무료취소 324,153원</td>
+          <td>부킹 12/9 무료취소<br>아고다 무료 324,153원</td>
           <td>부킹 조식포함 342,164원<br>(12/9 무료취소)</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">글로스터호텔 함덕</span><span class="region-sub">제주시 조천/함덕</span></td>
-          <td><span class="badge b-agoda">아고다</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.agoda.com/ko-kr/utop-ubless-hotel/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">글로스터호텔 함덕</a>
+            <span class="region-sub">제주시 조천/함덕</span>
+          </td>
+          <td><a class="badge b-agoda" href="https://www.agoda.com/ko-kr/utop-ubless-hotel/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">아고다 ↗</a></td>
           <td class="num"><span class="price-strong">246,591원</span><span class="price-sub">1박 82,197원</span></td>
           <td class="num"><span class="price-strong">339,171원</span> <span class="badge b-meal">조식2인</span><span class="price-sub">1박 113,057원</span></td>
           <td>12/9 무료취소<br>잔여 2실</td>
-          <td>트립 룸 262,500원 · 여기어때 룸 267,364원 / 조식 360,123원</td>
+          <td>트립 룸 262,500원<br>여기어때 조식 360,123원</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">루체빌</span><span class="region-sub">서귀포 안덕/중문</span></td>
-          <td><span class="badge b-trip">트립닷컴</span></td>
+          <td>
+            <a class="hotel-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1458633&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">루체빌</a>
+            <span class="region-sub">서귀포 안덕/중문</span>
+          </td>
+          <td><a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1458633&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 ↗</a></td>
           <td class="num"><span class="price-strong">252,366원</span><span class="price-sub">1박 84,122원</span></td>
           <td class="num"><span class="price-strong">316,050원</span> <span class="badge b-meal">조식2인</span><span class="price-sub">1박 105,350원</span></td>
           <td>잔여 3실<br>환불불가 (23평)</td>
-          <td>여기어때 룸 334,650원 / 조식 438,150원</td>
+          <td>여기어때 룸 334,650원<br>조식 438,150원</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">서귀포 느영나영펜션</span><span class="region-sub">서귀포 중문 인근</span></td>
-          <td><span class="badge b-trip">트립닷컴</span></td>
+          <td>
+            <a class="hotel-link" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=11235631&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">서귀포 느영나영펜션</a>
+            <span class="region-sub">서귀포 중문 인근</span>
+          </td>
+          <td><a class="badge b-trip" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=11235631&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 ↗</a></td>
           <td class="num"><span class="price-strong">253,750원</span><span class="price-sub">1박 84,583원</span></td>
           <td class="num">조식 미제공<span class="price-sub">객실 취사 가능</span></td>
           <td>잔여 1실<br>49㎡(15평)</td>
           <td>평점 9.5 · 주방/양념류 구비</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">그라벨 호텔 제주</span><span class="region-sub">제주시 외도/이호테우</span></td>
-          <td><span class="badge b-booking">부킹닷컴</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.booking.com/hotel/kr/grabel-jeju.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">그라벨 호텔 제주</a>
+            <span class="region-sub">제주시 외도/이호테우</span>
+          </td>
+          <td><a class="badge b-booking" href="https://www.booking.com/hotel/kr/grabel-jeju.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">부킹닷컴 ↗</a></td>
           <td class="num"><span class="price-strong">263,716원</span><span class="price-sub">1박 87,905원</span></td>
           <td class="num">별도 1인 25,000원<span class="price-sub">조식포함가 442,800원</span></td>
           <td>잔여 1실<br>부킹 환불불가</td>
-          <td>아고다 룸 295,959원(12/9 무료취소) / 조식 461,235원</td>
+          <td>아고다 룸 295,959원<br>(12/9 무료취소)</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">더 베스트 제주 성산</span><span class="region-sub">서귀포 성산일출봉</span></td>
-          <td><span class="badge b-booking">부킹닷컴</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.booking.com/hotel/kr/ramada-encore-jeju-seongsan.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">더 베스트 제주 성산</a>
+            <span class="region-sub">서귀포 성산일출봉</span>
+          </td>
+          <td><a class="badge b-booking" href="https://www.booking.com/hotel/kr/ramada-encore-jeju-seongsan.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">부킹닷컴 ↗</a></td>
           <td class="num"><span class="price-strong">283,800원</span><span class="price-sub">1박 94,600원</span></td>
           <td class="num"><span class="price-strong">353,460원</span> <span class="badge b-meal">조식2인</span><span class="price-sub">1박 117,820원</span></td>
           <td>12/9 무료취소<br>잔여 1실</td>
-          <td>4성급 · 평점 8.1 · 별도 조식 13,000원</td>
+          <td>4성급 · 평점 8.1<br>별도 조식 13,000원</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">제주 팔레스호텔</span><span class="region-sub">제주시 탑동/공항 10분</span></td>
-          <td><span class="badge b-yeogi">여기어때</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.yeogi.com/domestic-accommodations/9818?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">제주 팔레스호텔</a>
+            <span class="region-sub">제주시 탑동/공항 10분</span>
+          </td>
+          <td><a class="badge b-yeogi" href="https://www.yeogi.com/domestic-accommodations/9818?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">여기어때 ↗</a></td>
           <td class="num"><span class="price-strong">283,860원</span><span class="price-sub">1박 94,620원</span></td>
           <td class="num">유료 1인 15,000원<span class="price-sub">10층 조식당</span></td>
           <td>잔여 1실<br>쿠폰 적용가</td>
           <td>공항 10분 · 동문시장·탑동 인접</td>
         </tr>
         <tr>
-          <td><span class="hotel-title">제주 샬롬 호텔</span><span class="region-sub">제주시 시내 (삼성혈)</span></td>
-          <td><span class="badge b-booking">부킹닷컴</span></td>
+          <td>
+            <a class="hotel-link" href="https://www.booking.com/hotel/kr/shalom-jeju.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">제주 샬롬 호텔</a>
+            <span class="region-sub">제주시 시내 (삼성혈)</span>
+          </td>
+          <td><a class="badge b-booking" href="https://www.booking.com/hotel/kr/shalom-jeju.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">부킹닷컴 ↗</a></td>
           <td class="num"><span class="price-strong">377,150원</span><span class="price-sub">1박 125,717원</span></td>
           <td class="num">유료 1인 15,000원<span class="price-sub">미국식/뷔페</span></td>
           <td>부분 환불 가능<br>28㎡(요이불 4채)</td>
@@ -534,12 +593,13 @@
         </tr>
       </tbody>
     </table>
+    <p class="table-tip">※ <strong>안내:</strong> GitHub 저장소 미리보기(blob) 화면에서는 보안 정책상 PDF 내부 링크 클릭이 막힐 수 있습니다. <strong>https://momcast.github.io/jeju-ondol-hotels-2026/jeju-ondol-hotels-2026-12.pdf</strong> 주소 또는 PDF 다운로드 후 열어 클릭하세요.</p>
 
     <div class="page-break"></div>
 
     <h2>
-      2. 주요 추천 숙소 상세 정보 &amp; 바로가기 링크
-      <span class="sub">PDF에서 각 파란 버튼을 클릭하면 해당 날짜(12/12~12/15) 예약 페이지로 이동합니다</span>
+      2. 호텔별 상세 정보 &amp; 최저가 예약 링크 (1~6)
+      <span class="sub">진한 파란 버튼 = 해당 호텔 최저가 사이트 바로가기</span>
     </h2>
 
     <div class="detail-grid">
@@ -557,12 +617,12 @@
           <div>• 룸온리: <strong>3박 252,366원</strong> (1박 84,122원)</div>
         </div>
         <div class="card-meta">
-          <p><strong>조식:</strong> 해밀 레스토랑 한식·아시안 뷔페 (07:00~11:00, 현장가 24,000원 → 패키지 시 대폭 할인)</p>
+          <p><strong>조식:</strong> 해밀 레스토랑 한식·아시안 뷔페 (07:00~11:00, 현장가 24,000원 → 패키지 할인)</p>
           <p><strong>특징:</strong> 23평 초대형 순수 온돌, 전자레인지·무료 주차, 디아넥스 온천 할인.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&cityId=35796&hotelId=1458633&checkIn=2026-12-12&checkOut=2026-12-15&adult=2&children=0&crn=1&curr=KRW&barcurr=KRW" target="_blank">트립닷컴 예약 페이지</a>
-          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/6609?checkIn=2026-12-12&checkOut=2026-12-15&personal=2" target="_blank">여기어때 비교</a>
+          <a class="link-btn primary" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=1458633&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
+          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/6609?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">여기어때 비교 ↗</a>
         </div>
       </div>
 
@@ -584,8 +644,8 @@
           <p><strong>주의:</strong> 반드시 <code>Poolside Ondol Room</code> 선택 (일반 풀사이드 룸은 침대 있음).</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://www.agoda.com/ko-kr/jeju-shangrila-hotel_2/hotel/jeju-island-kr.html?countryId=212&finalPriceView=1&isShowMobileAppPrice=false&cid=-1&adults=2&children=0&rooms=1&checkIn=2026-12-12&currencyCode=KRW&filterBenefits=78322&syncIds=78322&los=3" target="_blank">아고다(조식 포함)</a>
-          <a class="link-btn" href="https://www.booking.com/hotel/kr/jeju-shangrila.ko.html?checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&group_children=0&selected_currency=KRW&lang=ko" target="_blank">부킹닷컴(룸온리)</a>
+          <a class="link-btn primary" href="https://www.agoda.com/ko-kr/jeju-shangrila-hotel_2/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;filterBenefits=78322&amp;syncIds=78322&amp;los=3" target="_blank">★ 조식 최저가 (아고다) ↗</a>
+          <a class="link-btn primary" href="https://www.booking.com/hotel/kr/jeju-shangrila.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">룸온리 최저가 (부킹) ↗</a>
         </div>
       </div>
 
@@ -607,8 +667,8 @@
           <p><strong>참고:</strong> 일반 침대 프레임 없이 약 5cm 저상 원목 판재 위 요·이불 구성.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&cityId=737&hotelId=7625656&checkIn=2026-12-12&checkOut=2026-12-15&adult=2&children=0&crn=1&curr=KRW&barcurr=KRW" target="_blank">트립닷컴 예약 페이지</a>
-          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/49046?checkIn=2026-12-12&checkOut=2026-12-15&personal=2" target="_blank">여기어때 비교</a>
+          <a class="link-btn primary" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=7625656&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
+          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/49046?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">여기어때 비교 ↗</a>
         </div>
       </div>
 
@@ -630,9 +690,9 @@
           <p><strong>특징:</strong> 함덕해변 바로 앞, 오션 온돌도 아고다 조식 2인 353,292원 가능.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://www.agoda.com/ko-kr/utop-ubless-hotel/hotel/jeju-island-kr.html?countryId=212&finalPriceView=1&isShowMobileAppPrice=false&cid=-1&adults=2&children=0&rooms=1&checkIn=2026-12-12&currencyCode=KRW&los=3" target="_blank">아고다 예약 페이지</a>
-          <a class="link-btn" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&cityId=737&hotelId=8426826&checkIn=2026-12-12&checkOut=2026-12-15&adult=2&children=0&crn=1&curr=KRW&barcurr=KRW" target="_blank">트립닷컴</a>
-          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/90604?checkIn=2026-12-12&checkOut=2026-12-15&personal=2" target="_blank">여기어때</a>
+          <a class="link-btn primary" href="https://www.agoda.com/ko-kr/utop-ubless-hotel/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">★ 최저가 예약 (아고다) ↗</a>
+          <a class="link-btn" href="https://kr.trip.com/hotels/detail/?cityEnName=Jeju+City&amp;cityId=737&amp;hotelId=8426826&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">트립닷컴 ↗</a>
+          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/90604?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">여기어때 ↗</a>
         </div>
       </div>
 
@@ -654,8 +714,8 @@
           <p><strong>참고:</strong> 아고다 텍스트 오기('더블베드')와 달리 실제 사진은 순수 바닥 온돌방.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://www.agoda.com/ko-kr/jeju-hotel-the-m/hotel/jeju-island-kr.html?countryId=212&finalPriceView=1&isShowMobileAppPrice=false&cid=-1&adults=2&children=0&rooms=1&checkIn=2026-12-12&currencyCode=KRW&los=3" target="_blank">아고다 예약 페이지</a>
-          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/66005?checkIn=2026-12-12&checkOut=2026-12-15&personal=2" target="_blank">여기어때 비교</a>
+          <a class="link-btn primary" href="https://www.agoda.com/ko-kr/jeju-hotel-the-m/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">★ 최저가 예약 (아고다) ↗</a>
+          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/66005?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">여기어때 비교 ↗</a>
         </div>
       </div>
 
@@ -677,12 +737,21 @@
           <p><strong>특징:</strong> 객실 내 전자레인지·세탁기(3박 이상 사용 가능)·무료 주차.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/54280?checkIn=2026-12-12&checkOut=2026-12-15&personal=2" target="_blank">여기어때 예약 페이지</a>
-          <a class="link-btn" href="https://www.agoda.com/ko-kr/hotel-win-story/hotel/jeju-island-kr.html?countryId=212&finalPriceView=1&isShowMobileAppPrice=false&cid=-1&adults=2&children=0&rooms=1&checkIn=2026-12-12&currencyCode=KRW&los=3" target="_blank">아고다</a>
-          <a class="link-btn" href="https://www.booking.com/hotel/kr/winseutori.ko.html?checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&group_children=0&selected_currency=KRW&lang=ko" target="_blank">부킹닷컴</a>
+          <a class="link-btn primary" href="https://www.yeogi.com/domestic-accommodations/54280?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">★ 최저가 예약 (여기어때) ↗</a>
+          <a class="link-btn" href="https://www.agoda.com/ko-kr/hotel-win-story/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">아고다 ↗</a>
+          <a class="link-btn" href="https://www.booking.com/hotel/kr/winseutori.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">부킹닷컴 ↗</a>
         </div>
       </div>
+    </div>
 
+    <div class="page-break"></div>
+
+    <h2>
+      2. 호텔별 상세 정보 &amp; 최저가 예약 링크 (7~12)
+      <span class="sub">12개 숙소 전체 개별 최저가 예약 링크 제공</span>
+    </h2>
+
+    <div class="detail-grid">
       <div class="hotel-card">
         <div class="card-head">
           <div>
@@ -701,7 +770,7 @@
           <p><strong>특징:</strong> 동부 여행 최적 입지의 4성급 호텔, 12/9까지 무료 취소.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://www.booking.com/hotel/kr/ramada-encore-jeju-seongsan.ko.html?checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&group_children=0&selected_currency=KRW&lang=ko" target="_blank">부킹닷컴 예약 페이지</a>
+          <a class="link-btn primary" href="https://www.booking.com/hotel/kr/ramada-encore-jeju-seongsan.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">★ 최저가 예약 (부킹닷컴) ↗</a>
         </div>
       </div>
 
@@ -723,60 +792,102 @@
           <p><strong>특징:</strong> 평점 8.5의 탄탄한 4성급 컨디션, 제주시 서쪽/애월 이동 편리.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://www.booking.com/hotel/kr/grabel-jeju.ko.html?checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&group_children=0&selected_currency=KRW&lang=ko" target="_blank">부킹닷컴 예약 페이지</a>
-          <a class="link-btn" href="https://www.agoda.com/ko-kr/grabel-hotel/hotel/jeju-island-kr.html?countryId=212&finalPriceView=1&isShowMobileAppPrice=false&cid=-1&adults=2&children=0&rooms=1&checkIn=2026-12-12&currencyCode=KRW&los=3" target="_blank">아고다(무료취소)</a>
+          <a class="link-btn primary" href="https://www.booking.com/hotel/kr/grabel-jeju.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">★ 최저가 예약 (부킹닷컴) ↗</a>
+          <a class="link-btn" href="https://www.agoda.com/ko-kr/grabel-hotel/hotel/jeju-island-kr.html?countryId=212&amp;finalPriceView=1&amp;isShowMobileAppPrice=false&amp;cid=-1&amp;adults=2&amp;children=0&amp;rooms=1&amp;checkIn=2026-12-12&amp;currencyCode=KRW&amp;los=3" target="_blank">아고다(무료취소) ↗</a>
         </div>
       </div>
 
       <div class="hotel-card">
         <div class="card-head">
           <div>
-            <h3 class="card-name">9. 하루 호텔 &amp; 느영나영펜션</h3>
-            <div class="card-region">서귀포 시내 / 중문 인근 (조식 미제공 실속형)</div>
+            <h3 class="card-name">9. 하루 호텔</h3>
+            <div class="card-region">서귀포시 중정로 (올레시장 660m · 천지연 270m) · 평점 9.3</div>
           </div>
-          <span class="badge b-trip">트립닷컴</span>
+          <span class="badge b-trip">트립닷컴 최저가</span>
         </div>
         <div class="card-prices">
-          <div>• <strong>하루 호텔</strong> (스탠다드 온돌): <span class="price-strong">3박 125,262원</span> (1박 41,755원)</div>
-          <div>• <strong>느영나영펜션</strong> (49㎡ 온돌, 취사): <strong>3박 253,750원</strong> (1박 84,583원)</div>
+          <div><strong>스탠다드 온돌</strong> · 침대 없는 바닥 요이불</div>
+          <div>• 트립닷컴: <span class="price-strong">3박 125,262원</span> (1박 41,755원 · 잔여 1실)</div>
         </div>
         <div class="card-meta">
-          <p><strong>특징:</strong> 하루 호텔은 올레시장 인근 초저가(잔여 1실), 느영나영펜션은 15평 넓은 취사형(평점 9.5).</p>
+          <p><strong>조식:</strong> 조식 미운영 (인근 서귀포 올레시장·아침식당 도보권)</p>
+          <p><strong>특징:</strong> 4개 플랫폼 통틀어 순수 온돌 최저가, 무료 주차 지원.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&cityId=35796&hotelId=125732279&checkIn=2026-12-12&checkOut=2026-12-15&adult=2&children=0&crn=1&curr=KRW&barcurr=KRW" target="_blank">하루 호텔</a>
-          <a class="link-btn" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&cityId=35796&hotelId=11235631&checkIn=2026-12-12&checkOut=2026-12-15&adult=2&children=0&crn=1&curr=KRW&barcurr=KRW" target="_blank">느영나영펜션</a>
+          <a class="link-btn primary" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=125732279&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
         </div>
       </div>
 
       <div class="hotel-card">
         <div class="card-head">
           <div>
-            <h3 class="card-name">10. 제주 팔레스호텔 &amp; 샬롬 호텔</h3>
-            <div class="card-region">제주시 탑동 / 시내 (공항 차량 10분)</div>
+            <h3 class="card-name">10. 서귀포 느영나영펜션</h3>
+            <div class="card-region">서귀포시 중문 색달해변 인근 · 평점 9.5</div>
           </div>
-          <span class="badge b-yeogi">여기어때</span> <span class="badge b-booking">부킹</span>
+          <span class="badge b-trip">트립닷컴 최저가</span>
         </div>
         <div class="card-prices">
-          <div>• <strong>제주 팔레스호텔</strong> (여기어때): <span class="price-strong">3박 283,860원</span> (조식 15,000원)</div>
-          <div>• <strong>제주 샬롬 호텔</strong> (부킹닷컴): <strong>3박 377,150원</strong> (조식 15,000원)</div>
+          <div><strong>49㎡ (15평) 온돌룸</strong> · 침대 없는 마루 바닥 요이불</div>
+          <div>• 트립닷컴: <span class="price-strong">3박 253,750원</span> (1박 84,583원 · 잔여 1실)</div>
         </div>
         <div class="card-meta">
-          <p><strong>특징:</strong> 공항 이동 부담이 적고 동문시장·탑동·제주시내 맛집 접근성이 뛰어난 온돌 객실.</p>
+          <p><strong>조식:</strong> 미제공 (객실 내 주방·취사 가능, 기본 양념류 구비)</p>
+          <p><strong>특징:</strong> 평점 9.5로 청결·친절 만족도 최상, 15평 여유 공간, 무료 주차.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn" href="https://www.yeogi.com/domestic-accommodations/9818?checkIn=2026-12-12&checkOut=2026-12-15&personal=2" target="_blank">제주 팔레스호텔</a>
-          <a class="link-btn" href="https://www.booking.com/hotel/kr/shalom-jeju.ko.html?checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&group_children=0&selected_currency=KRW&lang=ko" target="_blank">제주 샬롬 호텔</a>
+          <a class="link-btn primary" href="https://kr.trip.com/hotels/detail/?cityEnName=Seogwipo&amp;cityId=35796&amp;hotelId=11235631&amp;checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;adult=2&amp;children=0&amp;crn=1&amp;curr=KRW&amp;barcurr=KRW" target="_blank">★ 최저가 예약 (트립닷컴) ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">11. 제주 팔레스호텔</h3>
+            <div class="card-region">제주시 탑동 (공항 차량 10분 · 해안산책로 1분) · 평점 8.2</div>
+          </div>
+          <span class="badge b-yeogi">여기어때 최저가</span>
+        </div>
+        <div class="card-prices">
+          <div><strong>온돌 (6평)</strong> · 기준 3인/최대 4인 · 바닥 요이불 + 좌식 테이블</div>
+          <div>• 여기어때: <span class="price-strong">3박 283,860원</span> (1박 94,620원 · 잔여 1실)</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>조식:</strong> 10층 조식 레스토랑 유료 이용 (07:00~09:00, 투숙객 15,000원)</p>
+          <p><strong>특징:</strong> 공항·동문시장·흑돼지거리·이마트 인접, 첫날/막날 이동 편리.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://www.yeogi.com/domestic-accommodations/9818?checkIn=2026-12-12&amp;checkOut=2026-12-15&amp;personal=2" target="_blank">★ 최저가 예약 (여기어때) ↗</a>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-head">
+          <div>
+            <h3 class="card-name">12. 제주 샬롬 호텔</h3>
+            <div class="card-region">제주시 시내 삼성혈 인근 (공항 차량 10분) · 평점 7.5</div>
+          </div>
+          <span class="badge b-booking">부킹닷컴 최저가</span>
+        </div>
+        <div class="card-prices">
+          <div><strong>한실 객실 (28㎡)</strong> · 요이불 세트 4개</div>
+          <div>• 부킹닷컴: <span class="price-strong">3박 377,150원</span> (1박 125,717원 · 부분 환불 가능)</div>
+        </div>
+        <div class="card-meta">
+          <p><strong>조식:</strong> 유료 조식당 이용 가능 (미국식/뷔페, 성인 15,000원)</p>
+          <p><strong>특징:</strong> 제주시 중심가 위치, 28㎡의 넓은 바닥 공간과 4채 침구 제공.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://www.booking.com/hotel/kr/shalom-jeju.ko.html?checkin=2026-12-12&amp;checkout=2026-12-15&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW&amp;lang=ko" target="_blank">★ 최저가 예약 (부킹닷컴) ↗</a>
         </div>
       </div>
     </div>
 
     <div class="note-box">
-      <h3>예약 전 확인 사항</h3>
+      <h3>예약 전 확인 사항 &amp; PDF 링크 이용 팁</h3>
       <ul>
+        <li><strong>링크가 안 눌릴 때:</strong> GitHub <code>blob</code> 미리보기 화면은 보안 정책상 PDF 내부 링크 클릭이 차단됩니다. <strong>https://momcast.github.io/jeju-ondol-hotels-2026/jeju-ondol-hotels-2026-12.pdf</strong> (또는 웹 페이지)로 열거나 파일을 다운로드해 열어주세요.</li>
         <li><strong>세금·봉사료 포함 기준:</strong> 아고다는 화면 큰 금액이 세전 가격이며, 본 문서의 모든 금액은 세금·수수료가 포함된 최종 결제 기준입니다.</li>
         <li><strong>잔여 객실 임박:</strong> 온돌 객실은 수가 적어 대부분 잔여 1~2실 상태이며, 조회 시점(2026-12-08) 이후 가격과 잔여 수량이 실시간 변동될 수 있습니다.</li>
-        <li><strong>무료 취소 팁:</strong> 일정 변경 가능성이 있다면 12/9~12/11까지 무료 취소가 가능한 <em>글로스터호텔 함덕(아고다)</em>, <em>신신호텔 제주시티(부킹/아고다 무료취소)</em>, <em>더 베스트 제주 성산(부킹)</em>, <em>제주스카이호텔(트립닷컴)</em>을 우선 고려하세요.</li>
       </ul>
     </div>
 
